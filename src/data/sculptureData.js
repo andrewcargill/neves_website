@@ -48,8 +48,76 @@ import rakel2 from '../assets/media/images/projects/rakel/web_rakel2a.webp';
 import rakel3 from '../assets/media/images/projects/rakel/web_rakel3a.webp';
 import rakel4 from '../assets/media/images/projects/rakel/web_rakel4a.webp';
 
+import fairytale1 from '../assets/media/images/projects/fairytale/fairytale1.png';
+import fairytale2 from '../assets/media/images/projects/fairytale/fairytale2.png';
+import fairytale3 from '../assets/media/images/projects/fairytale/fairytale3.png';
+import fairytale4 from '../assets/media/images/projects/fairytale/fairytale4.png';
+
+import popupCrow1 from '../assets/media/images/projects/popupCrow/popupCrow1.png';
+import popupCrow2 from '../assets/media/images/projects/popupCrow/popupCrow2.png';
+import popupCrow3 from '../assets/media/images/projects/popupCrow/popupCrow3.png';
+import popupCrow4 from '../assets/media/images/projects/popupCrow/popupCrow4.png';
+import popupCrow5 from '../assets/media/images/projects/popupCrow/popupCrow5.png';
+import popupCrow6 from '../assets/media/images/projects/popupCrow/popupCrow6.png';
+import popupCrow7 from '../assets/media/images/projects/popupCrow/popupCrow7.png';
+import popupCrow8 from '../assets/media/images/projects/popupCrow/popupCrow8.png';
+
+import speechBubble1 from '../assets/media/images/projects/speechBubble/speechBubble1.png';
+import speechBubble2 from '../assets/media/images/projects/speechBubble/speechBubble2.png';
+import speechBubble3 from '../assets/media/images/projects/speechBubble/speechBubble3.png';
 
 const sculptureData = [
+  {
+    id: 10,
+    img: popupCrow1,
+    images: [
+      { src: popupCrow1, focal: "center" },
+      { src: popupCrow2, focal: "center" },
+      { src: popupCrow3, focal: "top" },
+      { src: popupCrow4, focal: "center" },
+      { src: popupCrow5, focal: "center" },
+      { src: popupCrow6, focal: "center" },
+      { src: popupCrow7, focal: "top" },
+      { src: popupCrow8, focal: "top" }
+    ],
+    title: 'Pop-up kråkan',
+    description: 'En interaktiv skulptur som kan pop-up i olika miljöer.',
+    year: '2026',
+    location: 'Vindeln, Sweden',
+    dimensions: '4m x 2m',
+    material: 'Furu',
+  },
+  {
+    id: 11,
+    img: fairytale1,
+    images: [
+      { src: fairytale1, focal: "center" },
+      { src: fairytale2, focal: "center" },
+      { src: fairytale3, focal: "center" },
+      { src: fairytale4, focal: "center" }
+    ],
+    title: 'Sagogläntan',
+    description: 'En serie skulpturer inspirerade av sagor och myter.',
+    year: 2026,
+    location: 'Vindeln, Sweden',
+    dimensions: 'Olika storlekar',
+    material: 'Furu',
+  },
+  {
+    id: 12,
+    img: speechBubble1,
+    images: [
+      { src: speechBubble1, focal: "center" },
+      { src: speechBubble2, focal: "center" },
+      { src: speechBubble3, focal: "center" }
+    ],
+    title: 'Förskolan Pratbubblan',
+    description: 'Vindelns förskola Pratbubblan har fått en ny skulptur som pryder deras gård.',
+    year: '2026',
+    location: 'Vindeln',
+    dimensions: 'Olika storlekar',
+    material: 'Furu',
+  },
   {
     id: 1,
     img: raven3,
@@ -66,7 +134,6 @@ const sculptureData = [
     dimensions: 'Skala 1:1',
     material: 'Furu',
   },
-
   {
     id: 2,
     img: owl2,
@@ -179,7 +246,7 @@ const sculptureData = [
     location: 'Vindeln, Sweden',
     dimensions: '2.4m x 2.4m',
     material: 'Akryl på Canvas',
-  },
+  }
 ];
 
 export default sculptureData;
