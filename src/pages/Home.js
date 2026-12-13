@@ -116,7 +116,7 @@ function Home() {
               className="fade-in-3"
               size="large"
               component={Link}
-              to="/sculptures"
+              to="/traskulpturer"
               variant="contained"
               color="secondary"
               sx={{
