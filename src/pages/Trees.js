@@ -78,11 +78,17 @@ function Trees() {
           <Typography
             variant="h1"
             margin={2}
-            sx={{ fontSize: "2.7rem", fontWeight: 700 }}
+            sx={{
+              fontSize: { xs: "2rem", sm: "2.7rem" },
+              fontWeight: 700,
+              minWidth: 0,
+              overflowWrap: "anywhere",
+              hyphens: "manual",
+            }}
             backgroundColor="rgba(0, 0, 0, 0.5)"
             color="white"
           >
-            Professionella trädfällningstjänster
+            Professionella trädfällnings&shy;tjänster
           </Typography>
         </Box>
 

@@ -1,0 +1,31 @@
+[debug] [2026-12-13T07:06:45.001Z] ----------------------------------------------------------------------
+[debug] [2026-12-13T07:06:45.005Z] Command:       /Users/andrewcargill/.nvm/versions/node/v22.23.2/bin/node /usr/local/bin/firebase deploy --only hosting --project neves-nu-website
+[debug] [2026-12-13T07:06:45.006Z] CLI Version:   14.0.1
+[debug] [2026-12-13T07:06:45.006Z] Platform:      darwin
+[debug] [2026-12-13T07:06:45.006Z] Node Version:  v22.23.2
+[debug] [2026-12-13T07:06:45.007Z] Time:          Sun Dec 13 2026 08:06:45 GMT+0100 (Central European Standard Time)
+[debug] [2026-12-13T07:06:45.007Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-12-13T07:06:45.273Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-12-13T07:06:45.274Z] > authorizing via signed-in user (andycargill1@gmail.com)
+[debug] [2026-12-13T07:06:45.274Z] [iam] checking project neves-nu-website for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-12-13T07:06:45.276Z] Checked if tokens are valid: true, expires at: 1797148172136
+[debug] [2026-12-13T07:06:45.276Z] Checked if tokens are valid: true, expires at: 1797148172136
+[debug] [2026-12-13T07:06:45.277Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/neves-nu-website:testIamPermissions [none]
+[debug] [2026-12-13T07:06:45.278Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/neves-nu-website:testIamPermissions x-goog-quota-user=projects/neves-nu-website
+[debug] [2026-12-13T07:06:45.278Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/neves-nu-website:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-13T07:06:45.605Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/neves-nu-website:testIamPermissions 200
+[debug] [2026-12-13T07:06:45.605Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/neves-nu-website:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-12-13T07:06:45.606Z] Checked if tokens are valid: true, expires at: 1797148172136
+[debug] [2026-12-13T07:06:45.606Z] Checked if tokens are valid: true, expires at: 1797148172136
+[debug] [2026-12-13T07:06:45.606Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/neves-nu-website [none]
+[debug] [2026-12-13T07:06:46.297Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/neves-nu-website 200
+[debug] [2026-12-13T07:06:46.297Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/neves-nu-website {"projectId":"neves-nu-website","projectNumber":"168589264548","displayName":"neves-nu-website","name":"projects/neves-nu-website","resources":{"hostingSite":"neves-nu-website"},"state":"ACTIVE","labels":{"firebase":"enabled"},"etag":"1_ecd0e8eb-f2d8-4996-a1f6-a45e2f5ffbeb"}
+[info] 
+[info] === Deploying to 'neves-nu-website'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-12-13T07:06:46.303Z] Checked if tokens are valid: true, expires at: 1797148172136
+[debug] [2026-12-13T07:06:46.303Z] Checked if tokens are valid: true, expires at: 1797148172136
+[debug] [2026-12-13T07:06:46.304Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/neves-nu-website/versions [none]
+[debug] [2026-12-13T07:06:46.304Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/neves-nu-website/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
